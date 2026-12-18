@@ -12,8 +12,8 @@ import matplotlib.pyplot as plt
 st.title('Walking route to mailbox and back')
 
 # Data
-df_gps = https://raw.githubusercontent.com/JannePaaso71/Walking-Analysis-application/refs/heads/main/Data/Linear_Accelerometer.csv
-df_acc = https://raw.githubusercontent.com/JannePaaso71/Walking-Analysis-application/refs/heads/main/Data/Location.csv
+df_acc = https://raw.githubusercontent.com/JannePaaso71/Walking-Analysis-application/refs/heads/main/Data/Linear_Accelerometer.csv
+df_gps = https://raw.githubusercontent.com/JannePaaso71/Walking-Analysis-application/refs/heads/main/Data/Location.csv
 
 # print(df.columns)
 
